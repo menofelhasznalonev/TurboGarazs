@@ -1,0 +1,22 @@
+﻿TURBOGARÁZS 2.0 – JAVÍTOTT RÉGEBBI VISUAL STUDIÓHOZ
+===================================================
+
+NYITÁS:
+1. A ZIP teljes tartalmát csomagold ki egy egyszerű mappába, pl. C:\WpfDolgozat\TurboGarazs.
+2. A TurboGarazs.sln fájlt nyisd meg Visual Studioban.
+3. Ha a Visual Studio kéri, telepítsd a ".NET desktop development" workloadot.
+4. A projekt .NET Framework 4.7.2-t céloz, ehhez a 4.7.2 Developer Pack / Targeting Pack kell.
+5. A projektet a Solution Explorerben jobb klikk > Set as Startup Project után F5-tel indíthatod.
+
+FONTOS:
+- A korábbi változat hibás ProjectTypeGuids tulajdonságát javítottam.
+- Ez NEM .NET 8-as projekt. .NET Framework 4.7.2, C# 7.3, klasszikus WPF .csproj.
+- A régi Visual Studio miatt most csak .sln fájl van a ZIP-ben; a .slnx az újabb VS-hez való.
+- Nincs NuGet-csomag vagy külső függőség.
+
+HA MÉG MINDIG UNLOADED:
+- Projekt jobb klikk > Reload Project; másold ki a konkrét hibaüzenetet, ha megjelenik.
+- Ellenőrizd a VS Installerben a .NET desktop development workloadot és a .NET Framework 4.7.2 targeting packot.
+- A File > Open > Project/Solution menüben a .sln fájlt válaszd.
+
+TANULÓI KEZDŐPROJEKT: az OOP metódusokban és ablakkezelő eseményekben maradtak TODO-k.

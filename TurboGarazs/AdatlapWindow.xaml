@@ -1,0 +1,55 @@
+<Window x:Class="TurboGarazs.AdatlapWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Jármű adatlap" Width="460" Height="405"
+        Background="#F1F5F9" WindowStartupLocation="CenterOwner">
+	<Grid Margin="24">
+
+
+		
+		<Grid.RowDefinitions>
+			<RowDefinition Height="*"/>
+			<RowDefinition Height="*"/>
+			<RowDefinition Height="*"/>
+			<RowDefinition Height="*"/>
+			<RowDefinition Height="*"/>
+			<RowDefinition Height="*"/>
+			<RowDefinition Height="*"/>
+		</Grid.RowDefinitions>
+
+		<Grid Grid.Row="0">
+			<TextBlock Text="Adatlap" FontSize="30" FontWeight="Bold"
+												Foreground="#1D4ED8"/>
+		</Grid>
+
+		<Grid Grid.Row="1">
+			<TextBlock Text="Név" FontSize="12" FontWeight="Bold"
+											Foreground="#1D4ED8"/>
+			<TextBlock x:Name="NevText" FontSize="12" FontWeight="Bold" Foreground="#1D4ED8"/>
+		</Grid>
+		<Grid Grid.Row="2">
+			<TextBlock Text="Típus" FontSize="12" FontWeight="Bold"
+											Foreground="#1D4ED8"/>
+			<TextBlock x:Name="TipusText"  FontSize="12" FontWeight="Bold" Foreground="#1D4ED8"/>
+		</Grid>
+		<Grid Grid.Row="3">
+			<TextBlock Text="Sebesség" FontSize="12" FontWeight="Bold"
+											Foreground="#1D4ED8"/>
+			<TextBlock x:Name="SebessegText"  FontSize="12" FontWeight="Bold" Foreground="#1D4ED8"/>
+		</Grid>
+		<Grid Grid.Row="4">
+			<TextBlock Text="Állapot" FontSize="12" FontWeight="Bold"
+											Foreground="#1D4ED8"/>
+			<TextBlock x:Name="AllapotText"  FontSize="12" FontWeight="Bold" Foreground="#1D4ED8"/>
+		</Grid>
+		<Grid Grid.Row="5">
+			<TextBlock Text="Pont" FontSize="12" FontWeight="Bold"
+											Foreground="#1D4ED8"/>
+			<TextBlock x:Name="PontText"  FontSize="12" FontWeight="Bold" Foreground="#1D4ED8"/>
+		</Grid>
+
+		<Grid Grid.Row="6">
+			<Button Content="Ablak bezárása" Click="Bezar_Click"/>
+		</Grid>
+	</Grid>
+</Window>
